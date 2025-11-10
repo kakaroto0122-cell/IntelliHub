@@ -141,6 +141,7 @@ nav .btn {
   align-items: center;
   justify-content: space-between;
   padding: 4rem 2rem;
+  flex-wrap: wrap;
 }
 
 .hero img {
@@ -235,3 +236,11 @@ ai-dashboard.jpg
 productivity.jpg
 marketing.jpg
 nutrition.jpg
+cd IntelliHub
+git init
+git add .
+git commit -m "🚀 IntelliHub - initial commit"
+git branch -M main
+git remote add origin https://github.com/SEU_USUARIO/IntelliHub.git
+git push -u origin main
+
